@@ -1,0 +1,24 @@
+# Executáveis
+survivor_terminal
+survivor_terminal.exe
+*.exe
+*.out
+
+# Arquivos de build
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+

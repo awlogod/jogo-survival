@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/dede/Documents/projetos/jogo_survival/output/main'
+relocations:     []
+...
