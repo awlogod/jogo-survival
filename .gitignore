@@ -3,6 +3,9 @@ survivor_terminal
 survivor_terminal.exe
 *.exe
 *.out
+output/
+main
+main.dSYM/
 
 # Arquivos de build
 *.o
